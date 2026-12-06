@@ -1,0 +1,42 @@
+{
+  "name": "repo-analyst",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI for Repo Analyst — commit-pinned architecture, security & CI/CD audits for public GitHub repositories via RapidAPI Hub.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "repo-analyst": "./bin/repo-analyst.mjs"
+  },
+  "exports": {
+    ".": "./src/client.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "github",
+    "code-review",
+    "security-audit",
+    "cicd",
+    "architecture",
+    "rapidapi",
+    "cli"
+  ],
+  "homepage": "https://rapidapi.com/dihandff/api/repo-analyst1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otpl8855-hash/repo-analyst-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/otpl8855-hash/repo-analyst-cli/issues"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
